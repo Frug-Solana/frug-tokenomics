@@ -1,22 +1,33 @@
-# FRUG token specs
+# ⚠️ DEPRECATED - frug-tokenomics
 
-Chain: Solana
+This repository has been **deprecated** and its content merged into [frug-knowledge-base](https://github.com/Frug-Solana/frug-knowledge-base).
 
-CA:
-`EBnA9HbJkhRTP1n1ZCkZzNCGjLssRWTetBFL9nzPpump`
+## New Location
 
-Total supply: 1,000,000,000
+**Tokenomics Documentation**: https://github.com/Frug-Solana/frug-knowledge-base/blob/main/project/tokenomics.md
 
-Tax: 0
+The new documentation includes:
+- Enhanced token specifications
+- Distribution breakdown
+- Utility details (current and future)
+- Economics and deflationary mechanisms
+- Analytics data sources
 
-DEX: PumpSwap
+## Quick Reference
 
-Allocation: none
+| Attribute | Value |
+|-----------|-------|
+| **CA** | `EBnA9HbJkhRTP1n1ZCkZzNCGjLssRWTetBFL9nzPpump` |
+| **Supply** | 1,000,000,000 |
+| **Tax** | 0% |
 
-Hackathon reserve: 10% (pump.fun hackathon)
+## Links
 
-Official links:
 - Website: https://frugsolana.xyz
 - X: https://x.com/FrugSolana
 - Telegram: https://t.me/frugsolana
-- Discord: https://discord.gg/md74jUqgVX
+
+---
+
+*Last updated: February 2, 2026*  
+*This repository will be archived in 30 days.*
